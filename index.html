@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="mb-3">Weather Statistics Dashboard</h1>
+
+<p class="text-muted">
+    Please Select a numeric column from the weather CSV to calculate basic stats.
+    Each run is saved in SQLite and displayed on this page.
+</p>
+
+<div class="row">
+  <div class="col-md-6 mb-4">
+    <div class="card">
+      <div class="card-header">
+        Run new analysis
+      </div>
+      <div class="card-body">
+        <form method="post" action="{{ url_for('index') }}">
+          <div class="mb-3">
+            <label for="column" class="form-label">Column</label>
+            <select class="form-select" id="column" name="column" required>
+              {% for c in numeric_cols %}
+                <option value="{{ c }}">{{ c }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Compute stats</button>
+        </form>
+      </div>
+    </div>
+
+    {% if last_stats %}
+      <div class="card mt-4">
+        <div class="card-header">
+          Latest run (this request)
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">{{ last_stats.column }}</h5>
+          <ul>
+            <li>Mean: {{ "%.3f"|format(last_stats.mean) }}</li>
+            <li>Median: {{ "%.3f"|format(last_stats.median) }}</li>
+            <li>Range: {{ "%.3f"|format(last_stats.data_range) }}</li>
+          </ul>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+
+  <!-- Right: history -->
+  <div class="col-md-6 mb-4">
+    <div class="card">
+      <div class="card-header">
+        Previous runs (saved in SQLite)
+      </div>
+      <div class="card-body">
+        {% if past_runs %}
+          <div class="table-responsive">
+            <table class="table table-sm table-striped align-middle">
+              <thead>
+                <tr>
+                  <th scope="col">When</th>
+                  <th scope="col">Column</th>
+                  <th scope="col">Mean</th>
+                  <th scope="col">Median</th>
+                  <th scope="col">Range</th>
+                </tr>
+              </thead>
+              <tbody>
+              {% for r in past_runs %}
+                <tr>
+                  <td>{{ r.created_at.strftime("%Y-%m-%d %H:%M:%S") }}</td>
+                  <td>{{ r.column_name }}</td>
+                  <td>{{ "%.2f"|format(r.mean) }}</td>
+                  <td>{{ "%.2f"|format(r.median) }}</td>
+                  <td>{{ "%.2f"|format(r.data_range) }}</td>
+                </tr>
+              {% endfor %}
+              </tbody>
+            </table>
+          </div>
+        {% else %}
+          <p class="text-muted mb-0">
+            No runs yet. Please submit your first analysis using the form on the left.
+          </p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

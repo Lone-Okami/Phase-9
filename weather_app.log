@@ -1,0 +1,286 @@
+2025-09-16 19:06:55,354 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 19:06:55,751 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 19:06:55,759 - INFO - WeatherStatCalculator initialized successfully
+2025-09-16 19:06:55,850 - INFO - WeatherStatIterator created
+2025-09-16 19:06:55,850 - INFO - Report generated successfully
+2025-09-16 20:07:49,335 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 20:07:49,717 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-16 20:07:49,724 - INFO - WeatherStatCalculator initialized successfully
+2025-09-16 20:07:49,743 - INFO - WeatherStatIterator created
+2025-09-16 20:07:49,743 - INFO - Report successfully generated
+2025-09-26 20:37:14,563 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:37:14,968 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:37:14,980 - INFO - WeatherStatCalculator initialized successfully
+2025-09-26 20:37:14,998 - INFO - WeatherStatIterator created
+2025-09-26 20:37:14,999 - INFO - Report successfully generated
+2025-09-26 20:41:54,519 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:41:54,953 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-09-26 20:41:54,965 - INFO - WeatherStatCalculator initialized successfully
+2025-09-26 20:41:54,985 - INFO - WeatherStatIterator created
+2025-09-26 20:41:54,985 - INFO - Report successfully generated
+2025-10-10 21:15:44,787 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 21:15:45,353 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 21:15:45,358 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 21:15:45,373 - INFO - WeatherStatIterator created
+2025-10-10 21:15:45,374 - INFO - Report successfully generated
+2025-10-10 21:17:28,028 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 21:17:28,442 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 21:17:28,447 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 21:17:28,456 - INFO - WeatherStatIterator created
+2025-10-10 21:17:28,457 - INFO - Report successfully generated
+2025-10-10 22:47:00,817 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:47:01,230 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:47:01,237 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 22:47:01,252 - INFO - WeatherStatIterator created
+2025-10-10 22:47:01,252 - INFO - Report successfully generated
+2025-10-10 22:48:05,920 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:48:06,322 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:48:07,839 - ERROR - An error occurred
+Traceback (most recent call last):
+  File "C:\Users\youss\Desktop\PycharmProjects\CS3270_Fall2025_Module5\wind_gust_analysis.py", line 98, in main
+    plt.bar(dirs_sorted, ys)
+    ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\pyplot.py", line 2989, in bar
+    return gca().bar(
+           ~~~~~~~~~^
+        x,
+        ^^
+    ...<5 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\__init__.py", line 1524, in inner
+    return func(
+        ax,
+        *map(cbook.sanitize_sequence, args),
+        **{k: cbook.sanitize_sequence(v) for k, v in kwargs.items()})
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\axes\_axes.py", line 2555, in bar
+    self._process_unit_info(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        [("x", x), ("y", y), ("y", height)], kwargs, convert=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\axes\_base.py", line 2663, in _process_unit_info
+    axis.update_units(data)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\axis.py", line 1754, in update_units
+    default = self._converter.default_units(data, self)
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\category.py", line 106, in default_units
+    axis.set_units(UnitData(data))
+                   ~~~~~~~~^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\category.py", line 182, in __init__
+    self.update(data)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\category.py", line 217, in update
+    _api.check_isinstance((str, bytes), value=val)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\_api\__init__.py", line 92, in check_isinstance
+    raise TypeError(
+    ...<4 lines>...
+            type_name(type(v))))
+TypeError: 'value' must be an instance of str or bytes, not a float
+2025-10-10 22:48:32,893 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:48:33,340 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:48:34,926 - ERROR - An error occurred
+Traceback (most recent call last):
+  File "C:\Users\youss\Desktop\PycharmProjects\CS3270_Fall2025_Module5\wind_gust_analysis.py", line 98, in main
+    plt.bar(dirs_sorted, ys)
+    ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\pyplot.py", line 2989, in bar
+    return gca().bar(
+           ~~~~~~~~~^
+        x,
+        ^^
+    ...<5 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\__init__.py", line 1524, in inner
+    return func(
+        ax,
+        *map(cbook.sanitize_sequence, args),
+        **{k: cbook.sanitize_sequence(v) for k, v in kwargs.items()})
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\axes\_axes.py", line 2555, in bar
+    self._process_unit_info(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        [("x", x), ("y", y), ("y", height)], kwargs, convert=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\axes\_base.py", line 2663, in _process_unit_info
+    axis.update_units(data)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\axis.py", line 1754, in update_units
+    default = self._converter.default_units(data, self)
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\category.py", line 106, in default_units
+    axis.set_units(UnitData(data))
+                   ~~~~~~~~^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\category.py", line 182, in __init__
+    self.update(data)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\category.py", line 217, in update
+    _api.check_isinstance((str, bytes), value=val)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\youss\AppData\Local\Programs\Python\Python313\Lib\site-packages\matplotlib\_api\__init__.py", line 92, in check_isinstance
+    raise TypeError(
+    ...<4 lines>...
+            type_name(type(v))))
+TypeError: 'value' must be an instance of str or bytes, not a float
+2025-10-10 22:51:21,049 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:51:21,444 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:51:24,338 - INFO - Wind gust analysis completed without errors.
+2025-10-10 22:54:25,816 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:54:26,254 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:54:29,420 - INFO - Wind gust analysis completed without errors.
+2025-10-10 22:59:39,325 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:59:39,774 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 22:59:39,781 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 22:59:39,795 - INFO - WeatherStatIterator created
+2025-10-10 22:59:39,795 - INFO - Report successfully generated
+2025-10-10 23:11:08,401 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:11:08,838 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:11:08,848 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 23:11:08,867 - INFO - WeatherStatIterator created
+2025-10-10 23:11:08,868 - INFO - Report successfully generated
+2025-10-10 23:11:08,868 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:11:09,257 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:11:12,350 - INFO - Wind gust analysis completed without errors.
+2025-10-10 23:19:13,930 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:19:14,412 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:19:14,416 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 23:19:14,428 - INFO - WeatherStatIterator created
+2025-10-10 23:19:14,429 - INFO - Report successfully generated
+2025-10-10 23:19:14,429 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:19:14,871 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:19:18,087 - INFO - Wind gust analysis completed without errors.
+2025-10-10 23:20:34,631 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:20:35,030 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:20:35,033 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 23:20:35,042 - INFO - WeatherStatIterator created
+2025-10-10 23:20:35,043 - INFO - Report successfully generated
+2025-10-10 23:20:35,043 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:20:35,419 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:20:38,695 - INFO - Wind gust analysis completed without errors.
+2025-10-10 23:44:40,428 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:44:40,912 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:44:40,919 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 23:44:40,936 - INFO - WeatherStatIterator created
+2025-10-10 23:44:40,936 - INFO - Report successfully generated
+2025-10-10 23:44:40,937 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:44:41,412 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:44:43,969 - INFO - Wind gust analysis completed without errors.
+2025-10-10 23:48:39,238 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:48:39,592 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:48:39,596 - INFO - WeatherStatCalculator initialized successfully
+2025-10-10 23:48:39,606 - INFO - WeatherStatIterator created
+2025-10-10 23:48:39,606 - INFO - Report successfully generated
+2025-10-10 23:48:39,606 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:48:39,959 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-10 23:48:42,486 - INFO - Wind gust analysis completed without errors.
+2025-10-31 20:47:42,853 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:47:43,270 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:47:43,279 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:47:43,295 - INFO - WeatherStatIterator created
+2025-10-31 20:47:43,296 - INFO - Report successfully generated
+2025-10-31 20:47:43,296 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:47:43,664 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:47:46,488 - INFO - Wind gust analysis completed without errors.
+2025-10-31 20:47:46,603 - INFO - starting async weather fetch tasks...
+2025-10-31 20:47:47,009 - INFO - async fetch finished for: MaxTemp
+2025-10-31 20:47:47,213 - INFO - async fetch finished for: MinTemp
+2025-10-31 20:47:47,417 - INFO - async fetch finished for: Rainfall
+2025-10-31 20:47:47,418 - INFO - all async weather fetch tasks completed
+2025-10-31 20:47:47,438 - INFO - starting parallel stats on 4 column(s) with pool=4
+2025-10-31 20:47:50,203 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:47:50,213 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:47:50,219 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:47:50,248 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:47:50,282 - INFO - parallel stat -> MaxTemp: mean=23.22, median=22.60
+2025-10-31 20:47:50,283 - INFO - parallel stat -> MinTemp: mean=12.18, median=12.00
+2025-10-31 20:47:50,283 - INFO - parallel stat -> Humidity3pm: mean=51.43, median=52.00
+2025-10-31 20:47:50,283 - INFO - parallel stat -> Humidity9am: mean=68.87, median=70.00
+2025-10-31 20:57:22,383 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:57:22,754 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:57:22,764 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:57:22,784 - INFO - WeatherStatIterator created
+2025-10-31 20:57:22,784 - INFO - Report successfully generated
+2025-10-31 20:57:22,784 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:57:23,141 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 20:57:25,658 - INFO - Wind gust analysis completed without errors.
+2025-10-31 20:57:25,782 - INFO - starting async weather fetch tasks...
+2025-10-31 20:57:26,184 - INFO - async fetch finished for: MaxTemp
+2025-10-31 20:57:26,385 - INFO - async fetch finished for: MinTemp
+2025-10-31 20:57:26,591 - INFO - async fetch finished for: Rainfall
+2025-10-31 20:57:26,592 - INFO - all async weather fetch tasks completed
+2025-10-31 20:57:26,604 - INFO - starting parallel stats on 4 column(s) with pool=4
+2025-10-31 20:57:28,654 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:57:28,674 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:57:28,678 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:57:28,686 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 20:57:28,713 - INFO - parallel stat -> MaxTemp: mean=23.22, median=22.60
+2025-10-31 20:57:28,713 - INFO - parallel stat -> MinTemp: mean=12.18, median=12.00
+2025-10-31 20:57:28,713 - INFO - parallel stat -> Humidity3pm: mean=51.43, median=52.00
+2025-10-31 20:57:28,713 - INFO - parallel stat -> Humidity9am: mean=68.87, median=70.00
+2025-10-31 23:21:06,726 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:21:07,134 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:21:07,142 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:21:07,160 - INFO - WeatherStatIterator created
+2025-10-31 23:21:07,161 - INFO - Report successfully generated
+2025-10-31 23:21:07,161 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:21:07,526 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:21:10,316 - INFO - Wind gust analysis completed without errors.
+2025-10-31 23:21:10,435 - INFO - starting async weather fetch tasks...
+2025-10-31 23:21:10,838 - INFO - async fetch finished for: MaxTemp
+2025-10-31 23:21:11,042 - INFO - async fetch finished for: MinTemp
+2025-10-31 23:21:11,247 - INFO - async fetch finished for: Rainfall
+2025-10-31 23:21:11,248 - INFO - all async weather fetch tasks completed
+2025-10-31 23:21:11,267 - INFO - starting parallel stats on 4 column(s) with pool=4
+2025-10-31 23:21:13,884 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:21:13,903 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:21:13,915 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:21:13,917 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:21:13,954 - INFO - parallel stat -> MaxTemp: mean=23.22, median=22.60
+2025-10-31 23:21:13,954 - INFO - parallel stat -> MinTemp: mean=12.18, median=12.00
+2025-10-31 23:21:13,954 - INFO - parallel stat -> Humidity3pm: mean=51.43, median=52.00
+2025-10-31 23:21:13,954 - INFO - parallel stat -> Humidity9am: mean=68.87, median=70.00
+2025-10-31 23:21:58,138 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:21:58,521 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:21:58,525 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:21:58,534 - INFO - WeatherStatIterator created
+2025-10-31 23:21:58,534 - INFO - Report successfully generated
+2025-10-31 23:21:58,534 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:21:58,856 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-10-31 23:22:01,682 - INFO - Wind gust analysis completed without errors.
+2025-10-31 23:22:01,861 - INFO - starting async weather fetch tasks...
+2025-10-31 23:22:02,270 - INFO - async fetch finished for: MaxTemp
+2025-10-31 23:22:02,475 - INFO - async fetch finished for: MinTemp
+2025-10-31 23:22:02,678 - INFO - async fetch finished for: Rainfall
+2025-10-31 23:22:02,678 - INFO - all async weather fetch tasks completed
+2025-10-31 23:22:02,698 - INFO - starting parallel stats on 4 column(s) with pool=4
+2025-10-31 23:22:05,118 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:22:05,123 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:22:05,126 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:22:05,139 - INFO - WeatherStatCalculator initialized successfully
+2025-10-31 23:22:05,170 - INFO - parallel stat -> MaxTemp: mean=23.22, median=22.60
+2025-10-31 23:22:05,170 - INFO - parallel stat -> MinTemp: mean=12.18, median=12.00
+2025-10-31 23:22:05,170 - INFO - parallel stat -> Humidity3pm: mean=51.43, median=52.00
+2025-10-31 23:22:05,170 - INFO - parallel stat -> Humidity9am: mean=68.87, median=70.00
+2025-11-14 21:51:58,800 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-14 21:51:58,800 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-14 21:51:58,800 - INFO -  * Restarting with stat
+2025-11-14 21:52:01,178 - WARNING -  * Debugger is active!
+2025-11-14 21:52:01,194 - INFO -  * Debugger PIN: 103-768-344
+2025-11-14 21:54:24,523 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-11-14 21:54:25,040 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-11-14 21:54:25,102 - INFO - 127.0.0.1 - - [14/Nov/2025 21:54:25] "GET / HTTP/1.1" 200 -
+2025-11-14 21:54:25,950 - INFO - 127.0.0.1 - - [14/Nov/2025 21:54:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-14 21:56:45,922 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-11-14 21:56:46,330 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-11-14 21:56:46,354 - INFO - WeatherStatCalculator initialized successfully
+2025-11-14 21:56:46,377 - INFO - Saved WeatherRun for column=WindGustSpeed
+2025-11-14 21:56:46,387 - INFO - 127.0.0.1 - - [14/Nov/2025 21:56:46] "POST / HTTP/1.1" 200 -
+2025-11-14 21:57:56,924 - INFO - Attempting to load file: AustraliaWeatherData/Weather Training Data.csv
+2025-11-14 21:57:57,284 - INFO - Successfully loaded file: AustraliaWeatherData/Weather Training Data.csv
+2025-11-14 21:57:57,303 - INFO - WeatherStatCalculator initialized successfully
+2025-11-14 21:57:57,315 - INFO - Saved WeatherRun for column=Sunshine
+2025-11-14 21:57:57,322 - INFO - 127.0.0.1 - - [14/Nov/2025 21:57:57] "POST / HTTP/1.1" 200 -
